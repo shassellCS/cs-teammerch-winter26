@@ -1,0 +1,67 @@
+/* City Silo Table + Pantry — design tokens
+ * Pulled from thecitysilo.com (Squarespace custom.css + theme site.css), 2026-11-25.
+ * Values marked "site" are exact from the live CSS; "logo" sampled from the logo file.
+ */
+
+@font-face {
+  font-family: "Trade Gothic";
+  src: url("fonts/TradeGothicLTStd.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Farmers Co-op";
+  src: url("fonts/FarmersCoop-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Color ---- */
+  --silo-green:        #406639; /* site: h2, h4, 10px page frame. PRIMARY */
+  --silo-green-cta:    #406539; /* site: large buttons / Catering + Order Online */
+  --silo-green-logo:   #3D6639; /* logo: solid fill of the logo PNG */
+  --silo-rust:         #8C3B19; /* site: h3, menu section titles, promo headlines */
+  --silo-squash:       #BB6125; /* site: menu item titles */
+  --silo-ink:          #000000; /* site: h1, prices, menu descriptions */
+  --silo-charcoal:     #272727; /* site: default dark buttons */
+  --silo-charcoal-2:   #222222; /* site: solid button / hover */
+  --silo-body:         rgba(82, 82, 82, 0.81); /* site: body copy (≈ #6A6A6A on white) */
+  --silo-white:        #FFFFFF; /* site: header, footer, page background */
+  --silo-linen:        #EAE7E6; /* sampled from screenshot: linen-texture promo band (approx.) */
+
+  /* ---- Type families ----
+   * Self-hostable (files in /fonts, already licensed for the site — confirm desktop/web license covers this use):
+   *   Trade Gothic   → body + paragraphs (site: `body, p`)
+   *   Farmers Co-op  → h4 display, green, uppercase, 35px
+   * Adobe Fonts (Typekit kit is locked to thecitysilo.com — needs its own web project for a new domain):
+   *   superclarendon     → h1 / site base font, menu item titles
+   *   din-condensed-web  → h2 / product titles
+   *   proxima-nova 600   → h3, nav labels, buttons (uppercase, .2em tracking)
+   */
+  --font-body:     "Trade Gothic", "Trade Gothic Next", "Helvetica Neue", Arial, sans-serif;
+  --font-display:  "Farmers Co-op", "Trade Gothic", "Arial Narrow", sans-serif;
+  --font-serif:    superclarendon, "Clarendon", "Rockwell", Georgia, serif;
+  --font-condensed: din-condensed-web, "DIN Condensed", "Oswald", "Arial Narrow", sans-serif;
+  --font-label:    proxima-nova, "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
+  /* ---- Type styles (site values) ---- */
+  --h1-size: 41px;  --h1-tracking: .03em;  --h1-leading: 1.2;  /* serif, uppercase, ink */
+  --h2-size: 28px;  --h2-tracking: .075em; --h2-leading: 1.4;  /* condensed, uppercase, green */
+  --h3-size: 15px;  --h3-tracking: .2em;   --h3-leading: 1.8;  /* label 600, uppercase, rust */
+  --h4-size: 35px;                                             /* display, uppercase, green */
+  --body-size: 16px; --body-tracking: .02em; --body-leading: 1.67;
+
+  /* ---- Buttons (site) ---- */
+  --btn-tracking: .2em;          /* uppercase, proxima-nova 600 */
+  --btn-sm: 9px;  --btn-sm-pad: 13px 26px;
+  --btn-md: 10px; --btn-md-pad: 21px 34px;
+  --btn-lg: 12px; --btn-lg-pad: 25px 46px;
+  --radius: 0;                   /* square corners everywhere */
+
+  /* ---- Layout ---- */
+  --frame: 10px solid var(--silo-green); /* full-page green border */
+  --logo-max-width: 149px;               /* header logo */
+}

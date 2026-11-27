@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>City Silo Team Merch</title>
+<link rel="icon" href="brand/logo/city-silo-roundel.png">
+<link rel="stylesheet" href="brand/tokens.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="frame">
+  <header class="site-header">
+    <a href="./" class="brand"><img src="brand/logo/city-silo-logo-green.png" alt="City Silo Table + Pantry"></a>
+    <nav class="filters" aria-label="Categories" id="filters"></nav>
+  </header>
+
+  <section class="band">
+    <p class="eyebrow">Team members only</p>
+    <h1>Team Merch, At Cost</h1>
+    <p class="sub">Every price here is what City Silo pays. No markup.</p>
+  </section>
+
+  <main>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <p class="empty" id="empty" hidden>Nothing in this category yet.</p>
+  </main>
+
+  <footer class="site-footer">
+    <img src="brand/logo/city-silo-roundel.png" alt="" width="56" height="56">
+    <p>Internal use only. Please don't share outside the City Silo team.</p>
+    <p class="small">Memphis · Germantown · Little Rock</p>
+  </footer>
+</div>
+
+<template id="card-tpl">
+  <article class="card">
+    <div class="photo"><img alt="" loading="lazy"><span class="badge" hidden></span></div>
+    <div class="body">
+      <p class="cat"></p>
+      <h2 class="name"></h2>
+      <p class="price"></p>
+      <div class="variants" role="group" aria-label="Version"></div>
+      <p class="desc"></p>
+      <dl class="specs"></dl>
+    </div>
+  </article>
+</template>
+
+<script src="assets/products.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
