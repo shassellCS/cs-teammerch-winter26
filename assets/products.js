@@ -51,11 +51,9 @@ window.PRODUCTS = [
     blank: "Richardson 256 rope cap",
     decoration: "Digital print",
     sizes: ["One size · adjustable"],
-    description: "Sunrise mark over CITY SILO and script Table + Pantry, with your home city underneath.",
+        description: "Sunrise mark over CITY SILO with script Table + Pantry.",
     variants: [
-      { label: "Memphis, Tenn", image: "assets/products/tp-hat-memphis.jpg" },
-      { label: "Little Rock, Arkansas", image: "assets/products/tp-hat-little-rock.jpg" },
-      { label: "Memphis | Little Rock", image: "assets/products/tp-hat-mem-lr.jpg" }
+      { label: "Sage", image: "assets/products/tp-hat.jpg" }
     ]
   },
   {
