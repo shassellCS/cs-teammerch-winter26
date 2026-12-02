@@ -9,7 +9,18 @@
 <link rel="stylesheet" href="brand/tokens.css">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<body>
+<body class="locked">
+<div class="gate" id="gate">
+  <form class="gate-card" id="gate-form" autocomplete="off">
+    <img src="brand/logo/city-silo-logo-green.png" alt="City Silo Table + Pantry" class="gate-logo">
+    <p class="eyebrow">Team members only</p>
+    <h1>Team Merch</h1>
+    <label for="gate-pw">Enter the team password</label>
+    <input type="password" id="gate-pw" name="pw" required autofocus>
+    <p class="gate-error" id="gate-error" role="alert" hidden>That's not it. Check with your manager for the current password.</p>
+    <button type="submit">Enter</button>
+  </form>
+</div>
 <div class="frame">
   <header class="site-header">
     <a href="./" class="brand"><img src="brand/logo/city-silo-logo-green.png" alt="City Silo Table + Pantry"></a>
@@ -19,6 +30,7 @@
   <section class="band">
     <p class="eyebrow">Team members only</p>
     <h1>Team Merch, Priced For You</h1>
+  </section>
 
   <main>
     <div class="grid" id="grid" aria-live="polite"></div>
@@ -48,5 +60,6 @@
 
 <script src="assets/products.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/gate.js"></script>
 </body>
 </html>

@@ -93,3 +93,32 @@ main { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; padding: 48px 24
   .band h1 { font-size: 28px; }
   main { padding: 32px 16px 48px; }
 }
+
+/* Password screen */
+body.locked .frame { display: none; }
+.gate {
+  min-height: 100vh; border: var(--frame); background: var(--silo-linen);
+  display: grid; place-items: center; padding: 24px 16px;
+}
+.gate-card {
+  background: #fff; width: 100%; max-width: 400px; padding: 40px 32px 36px;
+  text-align: center; border: 1px solid #E3E0DC; display: flex; flex-direction: column; gap: 12px;
+}
+.gate-logo { width: 140px; margin: 0 auto 12px; }
+.gate-card .eyebrow { margin: 0; }
+.gate-card h1 {
+  margin: 0 0 12px; font: 400 32px/1.2 var(--font-serif); letter-spacing: var(--h1-tracking);
+  text-transform: uppercase; color: var(--silo-rust);
+}
+.gate-card label { font-size: 15px; color: var(--silo-ink); }
+.gate-card input {
+  font: 16px var(--font-body); padding: 12px 14px; border: 1.5px solid var(--silo-charcoal);
+  border-radius: var(--radius); text-align: center; width: 100%;
+}
+.gate-card input:focus { outline: 2px solid var(--silo-green); outline-offset: 2px; }
+.gate-card button {
+  font: 600 var(--btn-lg) var(--font-label); letter-spacing: var(--btn-tracking); text-transform: uppercase;
+  background: var(--silo-green-cta); color: #fff; border: 0; padding: 16px; cursor: pointer; border-radius: var(--radius);
+}
+.gate-card button:hover { background: var(--silo-green); filter: brightness(1.08); }
+.gate-error { margin: 0; font-size: 14px; color: var(--silo-rust); }

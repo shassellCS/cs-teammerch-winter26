@@ -42,6 +42,51 @@ window.PRODUCTS = [
     ]
   },
   {
+    id: "born-and-raised-tee",
+    name: "Born and Raised Tee",
+    category: "Tees",
+    status: "available",
+    cost: null,
+    color: "Forest Green",
+    blank: "Bella+Canvas 3001",
+    decoration: "Front + back print",
+    sizes: [],
+    description: "City Silo round logo on the front. \"Born & raised in Memphis Tennessee\" on the back.",
+    variants: [
+      { label: "Forest Green", image: "assets/products/born-and-raised-tee.jpg" }
+    ]
+  },
+  {
+    id: "logo-ringer-tee",
+    name: "Logo Ringer Tee",
+    category: "Tees",
+    status: "available",
+    cost: null,
+    color: "White with green trim",
+    blank: "Tultex ringer tee",
+    decoration: "Front print",
+    sizes: [],
+    description: "Classic ringer tee with the big City Silo round logo on the front.",
+    variants: [
+      { label: "White / Green", image: "assets/products/logo-ringer-tee.jpg" }
+    ]
+  },
+  {
+    id: "memphis-chick-tee",
+    name: "Memphis Chick Tee",
+    category: "Tees",
+    status: "available",
+    cost: null,
+    color: "Athletic Heather",
+    blank: "Bella+Canvas",
+    decoration: "Front + back print",
+    sizes: [],
+    description: "\"Memphis Chick\" diamond on the front with a small City Silo round logo on the back.",
+    variants: [
+      { label: "Athletic Heather", image: "assets/products/memphis-chick-tee.jpg" }
+    ]
+  },
+  {
     id: "tp-rope-hat",
     name: "City Silo T+P Rope Hat",
     category: "Hats",
@@ -51,7 +96,7 @@ window.PRODUCTS = [
     blank: "Richardson 256 rope cap",
     decoration: "Digital print",
     sizes: ["One size · adjustable"],
-        description: "Sunrise mark over CITY SILO with script Table + Pantry.",
+    description: "Sunrise mark over CITY SILO with script Table + Pantry.",
     variants: [
       { label: "Sage", image: "assets/products/tp-hat.jpg" }
     ]
@@ -84,6 +129,66 @@ window.PRODUCTS = [
     description: "The Good Roots graphic on a foam-front trucker, with the City Silo script embroidered on the side.",
     variants: [
       { label: "Columbia Blue", image: "assets/products/good-roots-trucker.jpg" }
+    ]
+  },
+  {
+    id: "round-logo-trucker",
+    name: "Round Logo Trucker",
+    category: "Hats",
+    status: "available",
+    cost: null,
+    color: "Charcoal / white mesh",
+    blank: "Outdoor Cap FWT-130",
+    decoration: "Front logo",
+    sizes: ["One size · adjustable"],
+    description: "Soft charcoal trucker with the white City Silo round logo.",
+    variants: [
+      { label: "Charcoal", image: "assets/products/round-logo-trucker.jpg" }
+    ]
+  },
+  {
+    id: "round-logo-foam-trucker",
+    name: "Round Logo Foam Trucker",
+    category: "Hats",
+    status: "available",
+    cost: null,
+    color: "Kelly green / white",
+    blank: "OTTO foam-front trucker",
+    decoration: "Front logo",
+    sizes: ["One size · snapback"],
+    description: "Throwback foam-front trucker with the City Silo round logo.",
+    variants: [
+      { label: "Kelly Green", image: "assets/products/round-logo-foam-trucker.jpg" }
+    ]
+  },
+  {
+    id: "good-vibes-hat",
+    name: "Good Vibes Hat",
+    category: "Hats",
+    status: "available",
+    cost: null,
+    color: "Heather grey / birch, dark green bill",
+    blank: "Richardson 112",
+    decoration: "Front patch + back print",
+    sizes: ["One size · snapback"],
+    description: "\"good vibes only.\" patch on the front with CITY SILO arched across the back.",
+    variants: [
+      { label: "Heather / Green", image: "assets/products/good-vibes-hat.jpg" }
+    ]
+  },
+  {
+    id: "foxy-bbq-hat",
+    name: "Foxy BBQ Hat",
+    category: "Hats",
+    status: "available",
+    cost: null,
+    color: "White / light blue, gold bill",
+    blank: "Richardson 112",
+    decoration: "Front patch + back print",
+    sizes: ["One size · snapback"],
+    description: "Red \"foxybbq\" patch on the front with CITY SILO arched across the back.",
+    variants: [
+      { label: "Blue / Gold", image: "assets/products/foxy-bbq-hat.jpg" }
     ]
   }
 ];

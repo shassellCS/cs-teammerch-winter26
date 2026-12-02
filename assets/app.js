@@ -1,4 +1,4 @@
-(function () {
+window.startCatalogue = function () {
   var products = window.PRODUCTS || [];
   var categories = ["All"].concat(window.CATEGORIES || []);
   var grid = document.getElementById("grid");
@@ -93,4 +93,4 @@
   });
 
   render();
-})();
+};
