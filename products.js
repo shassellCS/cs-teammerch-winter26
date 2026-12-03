@@ -6,7 +6,7 @@
  * status:   "available" | "coming-soon" | "sold-out"
  * variants: each variant can have its own image (and its own cost, if it differs).
  */
-window.CATEGORIES = ["Tees", "Hats"];
+window.CATEGORIES = ["Tees", "Sweatshirts", "Hats"];
 
 window.PRODUCTS = [
   {
@@ -14,7 +14,7 @@ window.PRODUCTS = [
     name: "Made With Goodness Tee",
     category: "Tees",
     status: "coming-soon",
-    cost: null,
+    cost: 15.25,
     color: "Mustard",
     blank: "Bella+Canvas tee",
     decoration: "Screen print · left chest + back, 1 color (PMS 470C)",
@@ -31,7 +31,7 @@ window.PRODUCTS = [
     name: "Good Roots Tee",
     category: "Tees",
     status: "coming-soon",
-    cost: null,
+    cost: 15.25,
     color: "Heather Royal Blue",
     blank: "Bella+Canvas 3001 CVC",
     decoration: "Screen print · front + sleeve, 5 colors",
@@ -46,7 +46,7 @@ window.PRODUCTS = [
     name: "Born and Raised Tee",
     category: "Tees",
     status: "available",
-    cost: null,
+    cost: 15.25,
     color: "Forest Green",
     blank: "Bella+Canvas 3001",
     decoration: "Front + back print",
@@ -61,7 +61,7 @@ window.PRODUCTS = [
     name: "Logo Ringer Tee",
     category: "Tees",
     status: "available",
-    cost: null,
+    cost: 15.25,
     color: "White with green trim",
     blank: "Tultex ringer tee",
     decoration: "Front print",
@@ -72,11 +72,26 @@ window.PRODUCTS = [
     ]
   },
   {
+    id: "skyline-tee",
+    name: "Skyline Tee",
+    category: "Tees",
+    status: "available",
+    cost: 15.25,
+    color: "Navy",
+    blank: "Bella+Canvas tee",
+    decoration: "Front print",
+    sizes: [],
+    description: "Sunset skyline with the City Silo silo and barn above the City Silo logo.",
+    variants: [
+      { label: "Navy", image: "assets/products/skyline-tee.jpg" }
+    ]
+  },
+  {
     id: "memphis-chick-tee",
     name: "Memphis Chick Tee",
     category: "Tees",
     status: "available",
-    cost: null,
+    cost: 15.25,
     color: "Athletic Heather",
     blank: "Bella+Canvas",
     decoration: "Front + back print",
@@ -87,11 +102,41 @@ window.PRODUCTS = [
     ]
   },
   {
+    id: "skyline-hoodie",
+    name: "Skyline Hoodie",
+    category: "Sweatshirts",
+    status: "available",
+    cost: 22.50,
+    color: "Navy",
+    blank: "Lane Seven French Terry hoodie",
+    decoration: "Front print",
+    sizes: [],
+    description: "Lightweight French terry hoodie with the sunset skyline and City Silo logo.",
+    variants: [
+      { label: "Navy", image: "assets/products/skyline-hoodie.jpg" }
+    ]
+  },
+  {
+    id: "city-silo-crewneck",
+    name: "City Silo Crewneck",
+    category: "Sweatshirts",
+    status: "available",
+    cost: 22.50,
+    color: "Forest Green",
+    blank: "Champion Powerblend crewneck",
+    decoration: "Front + back print",
+    sizes: [],
+    description: "Classic Champion crewneck with the City Silo script across the chest.",
+    variants: [
+      { label: "Forest Green", image: "assets/products/city-silo-crewneck.jpg" }
+    ]
+  },
+  {
     id: "tp-rope-hat",
     name: "City Silo T+P Rope Hat",
     category: "Hats",
     status: "coming-soon",
-    cost: null,
+    cost: 17.50,
     color: "Sage with white rope",
     blank: "Richardson 256 rope cap",
     decoration: "Digital print",
@@ -106,7 +151,7 @@ window.PRODUCTS = [
     name: "Monogram Cap",
     category: "Hats",
     status: "coming-soon",
-    cost: null,
+    cost: 17.50,
     color: "Forest green",
     blank: "AS Colour Class Canvas 1156",
     decoration: "Embroidery",
@@ -121,7 +166,7 @@ window.PRODUCTS = [
     name: "Good Roots Trucker",
     category: "Hats",
     status: "coming-soon",
-    cost: null,
+    cost: 17.50,
     color: "Columbia Blue",
     blank: "OTTO 5-panel high-crown mesh trucker",
     decoration: "Digital print + embroidery",
@@ -136,7 +181,7 @@ window.PRODUCTS = [
     name: "Round Logo Trucker",
     category: "Hats",
     status: "available",
-    cost: null,
+    cost: 17.50,
     color: "Charcoal / white mesh",
     blank: "Outdoor Cap FWT-130",
     decoration: "Front logo",
@@ -151,7 +196,7 @@ window.PRODUCTS = [
     name: "Round Logo Foam Trucker",
     category: "Hats",
     status: "available",
-    cost: null,
+    cost: 17.50,
     color: "Kelly green / white",
     blank: "OTTO foam-front trucker",
     decoration: "Front logo",
@@ -166,7 +211,7 @@ window.PRODUCTS = [
     name: "Good Vibes Hat",
     category: "Hats",
     status: "available",
-    cost: null,
+    cost: 17.50,
     color: "Heather grey / birch, dark green bill",
     blank: "Richardson 112",
     decoration: "Front patch + back print",
@@ -181,7 +226,7 @@ window.PRODUCTS = [
     name: "Foxy BBQ Hat",
     category: "Hats",
     status: "available",
-    cost: null,
+    cost: 17.50,
     color: "White / light blue, gold bill",
     blank: "Richardson 112",
     decoration: "Front patch + back print",

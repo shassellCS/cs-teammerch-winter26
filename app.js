@@ -21,7 +21,7 @@ window.startCatalogue = function () {
       el.appendChild(document.createTextNode(money.format(cost)));
       var note = document.createElement("span");
       note.className = "note";
-      note.textContent = "at cost";
+      note.textContent = "team price";
       el.appendChild(note);
     } else {
       el.className = "price tbd";
